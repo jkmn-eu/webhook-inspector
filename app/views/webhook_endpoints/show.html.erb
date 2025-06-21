@@ -1,0 +1,6 @@
+<H1>COUCOU BIENVENUE SUR LA PAGE DES WEBHOOKS</H1>
+
+<% unless current_user %>
+    <p>User non loggé</p>
+<% end %>
+<%= @endpoint.uuid %>

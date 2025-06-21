@@ -1,0 +1,17 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  webhook_endpoint: one
+  headers: 
+  raw_body: MyText
+  status_code: 1
+  response_body: MyText
+  received_at: 2025-06-12 18:24:34
+
+two:
+  webhook_endpoint: two
+  headers: 
+  raw_body: MyText
+  status_code: 1
+  response_body: MyText
+  received_at: 2025-06-12 18:24:34
